@@ -5,7 +5,7 @@
 //
 // GitHub reports work in private repositories as anonymous "contributions"
 // (restrictedContributionsCount), not as commits, so the card labels the
-// totals as contributions. Zero dependencies; needs Node 20+ for global fetch.
+// totals as contributions. Zero dependencies; CI runs it on Node 24.
 
 import { mkdir, writeFile } from "node:fs/promises";
 import path from "node:path";
