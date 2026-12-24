@@ -88,12 +88,12 @@ The parts I designed and built:
 
 | Area | Tools |
 | :--- | :--- |
-| Languages | <picture><source media="(prefers-color-scheme: dark)" srcset=".github/readme/stack-languages-dark.svg" /><img src=".github/readme/stack-languages-light.svg" height="42" alt="" /></picture><br />Python, TypeScript, Go, HCL |
+| Languages | <picture><source media="(prefers-color-scheme: dark)" srcset=".github/readme/stack-languages-dark.svg" /><img src=".github/readme/stack-languages-light.svg" height="42" alt="" /></picture><br />Rust, Python, TypeScript, Go, HCL |
 | AI and LLM systems | <picture><source media="(prefers-color-scheme: dark)" srcset=".github/readme/stack-ai-dark.svg" /><img src=".github/readme/stack-ai-light.svg" height="42" alt="" /></picture><br />Anthropic Claude, AWS Bedrock, OpenAI API, LangGraph, LangChain, Model Context Protocol, Vercel AI SDK, Pinecone, hybrid retrieval and reranking, LLM evaluation, Langfuse, LangSmith |
 | Infrastructure | <picture><source media="(prefers-color-scheme: dark)" srcset=".github/readme/stack-infrastructure-dark.svg" /><img src=".github/readme/stack-infrastructure-light.svg" height="42" alt="" /></picture><br />Kubernetes, Docker, Podman, Terraform Enterprise, Consul, Nomad, Vault, PostgreSQL, Redis |
 | Cloud | <picture><source media="(prefers-color-scheme: dark)" srcset=".github/readme/stack-cloud-dark.svg" /><img src=".github/readme/stack-cloud-light.svg" height="42" alt="" /></picture><br />AWS (EKS, ECS, EC2, Bedrock, RDS, S3, IAM), GCP, Azure |
 | Observability and delivery | <picture><source media="(prefers-color-scheme: dark)" srcset=".github/readme/stack-delivery-dark.svg" /><img src=".github/readme/stack-delivery-light.svg" height="42" alt="" /></picture><br />OpenTelemetry, Prometheus, Grafana, Datadog, Sentry, GitHub Actions, Argo CD, Vercel |
-| Web | <picture><source media="(prefers-color-scheme: dark)" srcset=".github/readme/stack-web-dark.svg" /><img src=".github/readme/stack-web-light.svg" height="42" alt="" /></picture><br />Next.js, React, Node.js, FastAPI, Supabase |
+| Web and desktop | <picture><source media="(prefers-color-scheme: dark)" srcset=".github/readme/stack-web-dark.svg" /><img src=".github/readme/stack-web-light.svg" height="42" alt="" /></picture><br />Next.js, React, Tauri, Node.js, FastAPI, Supabase |
 
 ## What I'm interested in
 
