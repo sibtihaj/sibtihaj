@@ -16,7 +16,7 @@
 Most of what I know comes from production systems that broke in ways nobody planned for.
 I've spent years debugging Kubernetes clusters, Terraform Enterprise installs in air-gapped networks and service meshes in other people's data centres, usually while something important was down.
 That taught me to care about what software does after it ships: how it fails, how you observe it, and how you get it back.
-I bring that to everything I build, from client applications at my studio, Webifex Labs, to an AI marking platform and the open-source tools below.
+I bring that to everything I build, from client applications at my studio, Webifex Labs, to an AI marking platform, a desktop app for coding agents and the open-source tools below.
 
 ## What I'm working on: AI code review at CodeRabbit
 
@@ -37,7 +37,23 @@ My part is the enterprise self-hosted side: running it inside customers' own inf
 | Project | What it is | Status |
 | --- | --- | --- |
 | [bolt](https://github.com/sibtihaj/bolt) | Provisions Terraform Enterprise test environments in one command, so reproducing a customer issue takes minutes instead of an afternoon. Go, installable from my [Homebrew tap](https://github.com/sibtihaj/homebrew-tap). | Preparing the first public release |
-| **DOM** | A lightweight development environment that aims to give you the features of a desktop IDE with the memory footprint of a terminal editor. | In active development, repository coming soon |
+
+### DORM
+
+DORM (Dispatch. Orchestrate. Review. Merge.) is a macOS desktop app I'm building through Webifex Labs for running Claude Code and Codex side by side.
+It brings agent chat, Git worktrees and pull request review into one window, and it's designed to leave as much RAM as possible for the agents, builds and tests themselves.
+
+- **One worktree per task:** each agent gets its own branch, worktree and chat, so several can work on the same repository without stepping on each other.
+- **Orchestration in chat:** ask for a team of workers, watch up to six live in split panes, and redirect, follow up or stop one while the others keep going.
+- **Memory first:** a Rust scheduler holds new messages when macOS reports memory pressure and releases them one at a time as the Mac recovers.
+  One shared reader feeds every visible pane, and the browser preview creates a single WebKit view only when you open it.
+- **Review beside the conversation:** a pull request pane with files, commits and checks, Mermaid diagrams rendered in chat, and read-only Codex reviews before you push.
+- **Bots that sit idle:** saved review bots keep their instructions and history on disk and need no running agent process between jobs.
+
+With no sessions open it uses about 330 MB on a 24 GB MacBook Pro, and the scheduler stays around 5 MiB while monitoring eight workers.
+It's in private preview for Apple silicon.
+
+**Stack:** Rust, Tauri 2, React 19, TypeScript, Vite, TanStack Virtual, Mermaid with ELK layouts, Vitest.
 
 ### Studifex
 
