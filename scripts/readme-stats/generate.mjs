@@ -11,7 +11,6 @@ import { mkdir, writeFile } from "node:fs/promises";
 import path from "node:path";
 
 const API = "https://api.github.com/graphql";
-const DAY_MS = 24 * 60 * 60 * 1000;
 
 const token = process.env.GITHUB_TOKEN;
 const login = process.env.GH_USER || "sibtihaj";
@@ -99,8 +98,8 @@ async function fetchStats() {
     .sort((a, b) => a.date.localeCompare(b.date));
 
   const today = calendar.at(-1).date;
-  const yearAgo = isoDate(new Date(Date.parse(today) - 364 * DAY_MS));
-  const lastYear = calendar.filter((d) => d.date >= yearAgo);
+  // The caption total and the weekly bars share one 52-week window.
+  const lastYear = calendar.slice(-52 * 7);
 
   const totalPrs = profile.user.pullRequests.totalCount;
   const publicPrs = profile.publicPullRequests.issueCount;
@@ -117,7 +116,7 @@ async function fetchStats() {
     // The token decides which PRs are visible; say so on the card.
     pullRequestsIncludePrivate: totalPrs > publicPrs,
     publicRepos: profile.user.repositories.totalCount,
-    weekly: weeklyTotals(calendar.slice(-364)),
+    weekly: weeklyTotals(lastYear),
   };
 }
 
