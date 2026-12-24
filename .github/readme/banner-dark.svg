@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="280" viewBox="0 0 1200 280" role="img" aria-label="Syed Ibtihaj Ul Haque. I work on developer tooling, infrastructure and LLM systems, and I like knowing how things behave once they reach production.">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0B1222"/><stop offset="1" stop-color="#0D1117"/></linearGradient>
+<linearGradient id="brand" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#1E40AF"/><stop offset="0.5" stop-color="#2563EB"/><stop offset="0.8" stop-color="#3B82F6"/><stop offset="1" stop-color="#22D3EE"/></linearGradient>
+<linearGradient id="shine" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset="0.5" stop-color="#fff" stop-opacity="0.9"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<filter id="blur" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="48"/></filter>
+<pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1" fill="#64748B"/></pattern>
+<radialGradient id="fade" cx="0.82" cy="0.45" r="0.55"><stop offset="0" stop-color="#fff" stop-opacity="0.55"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient>
+<mask id="dotmask"><rect width="1200" height="280" fill="url(#fade)"/></mask>
+<clipPath id="card"><rect width="1200" height="280" rx="20"/></clipPath>
+<clipPath id="bar"><rect x="64" y="216" width="132" height="3" rx="1.5"/></clipPath>
+</defs>
+<style>
+text{font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif}
+.kicker{font-size:13px;font-weight:600;letter-spacing:2.2px;fill:#60A5FA}
+.name{font-size:46px;font-weight:500;letter-spacing:-0.6px;fill:#F0F6FC}
+.tag{font-size:19px;fill:#AAB4C0}
+.b1{animation:d1 18s ease-in-out infinite alternate}
+.b2{animation:d2 22s ease-in-out infinite alternate}
+.b3{animation:d3 26s ease-in-out infinite alternate}
+.l{stroke:#60A5FA;stroke-opacity:.28;stroke-width:1.2;animation:lp 6s ease-in-out infinite}
+.n{fill:#60A5FA;animation:np 4s ease-in-out infinite}
+.sh{animation:sh 5s ease-in-out 1s infinite}
+@keyframes d1{to{transform:translate(140px,30px)}}
+@keyframes d2{to{transform:translate(-160px,-20px)}}
+@keyframes d3{to{transform:translate(-80px,40px)}}
+@keyframes lp{0%,100%{stroke-opacity:.18}50%{stroke-opacity:.5}}
+@keyframes np{0%,100%{opacity:.55}50%{opacity:1}}
+@keyframes sh{0%{transform:translateX(-140px)}60%,100%{transform:translateX(160px)}}
+@media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+</style>
+<g clip-path="url(#card)">
+<rect width="1200" height="280" fill="url(#bg)"/>
+<g filter="url(#blur)" opacity="0.34">
+<circle class="b1" cx="760" cy="40" r="150" fill="#2563EB"/>
+<circle class="b2" cx="1080" cy="220" r="140" fill="#06B6D4"/>
+<circle class="b3" cx="420" cy="300" r="160" fill="#6366F1"/>
+</g>
+<rect width="1200" height="280" fill="url(#dots)" mask="url(#dotmask)" opacity="0.5"/>
+<g><line class="l" style="animation-delay:0.00s" x1="905" y1="92" x2="985" y2="58"/><line class="l" style="animation-delay:0.35s" x1="985" y1="58" x2="1072" y2="96"/><line class="l" style="animation-delay:0.70s" x1="1072" y1="96" x2="1040" y2="170"/><line class="l" style="animation-delay:1.05s" x1="1040" y1="170" x2="948" y2="186"/><line class="l" style="animation-delay:1.40s" x1="948" y1="186" x2="905" y2="92"/><line class="l" style="animation-delay:1.75s" x1="1040" y1="170" x2="1120" y2="196"/><line class="l" style="animation-delay:2.10s" x1="905" y1="92" x2="870" y2="152"/><line class="l" style="animation-delay:2.45s" x1="870" y1="152" x2="948" y2="186"/><line class="l" style="animation-delay:2.80s" x1="1072" y1="96" x2="1120" y2="196"/><circle class="n" style="animation-delay:0.00s" cx="905" cy="92" r="3.5"/><circle class="n" style="animation-delay:0.50s" cx="985" cy="58" r="3.5"/><circle class="n" style="animation-delay:1.00s" cx="1072" cy="96" r="3.5"/><circle class="n" style="animation-delay:1.50s" cx="1040" cy="170" r="5"/><circle class="n" style="animation-delay:2.00s" cx="948" cy="186" r="3.5"/><circle class="n" style="animation-delay:2.50s" cx="1120" cy="196" r="3.5"/><circle class="n" style="animation-delay:3.00s" cx="870" cy="152" r="3.5"/></g>
+</g>
+<rect x="0.5" y="0.5" width="1199" height="279" rx="19.5" fill="none" stroke="#1F2A40"/>
+<text class="kicker" x="64" y="78">DEVELOPER TOOLING  ·  INFRASTRUCTURE  ·  LLM SYSTEMS</text>
+<text class="name" x="62" y="134">Syed Ibtihaj Ul Haque</text>
+<g>
+<text class="tag" x="64" y="174">I work on developer tooling, infrastructure and LLM systems,</text>
+<text class="tag" x="64" y="200">and I like knowing how things behave once they reach production.</text>
+</g>
+<rect x="64" y="216" width="132" height="3" rx="1.5" fill="url(#brand)"/>
+<g clip-path="url(#bar)"><rect class="sh" x="64" y="216" width="60" height="3" fill="url(#shine)" opacity="0.6"/></g>
+</svg>
