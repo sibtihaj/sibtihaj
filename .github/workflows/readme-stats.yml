@@ -1,0 +1,40 @@
+name: README stats
+
+on:
+  schedule:
+    - cron: "17 3 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: readme-stats
+  cancel-in-progress: true
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - name: Generate stats cards
+        env:
+          # STATS_TOKEN is optional: a personal token also counts private pull requests.
+          GITHUB_TOKEN: ${{ secrets.STATS_TOKEN || secrets.GITHUB_TOKEN }}
+          GH_USER: ${{ github.repository_owner }}
+        run: node scripts/readme-stats/generate.mjs "$RUNNER_TEMP/readme-stats"
+
+      - name: Publish to the output branch
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git switch --orphan output
+          cp "$RUNNER_TEMP"/readme-stats/*.svg .
+          git add -- *.svg
+          git commit --quiet -m "Update README stats"
+          git push --force origin output
