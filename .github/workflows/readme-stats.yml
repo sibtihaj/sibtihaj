@@ -35,6 +35,8 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git switch --orphan output
           cp "$RUNNER_TEMP"/readme-stats/*.svg .
-          git add -- *.svg
+          # Vercel reads vercel.json from the pushed commit, so the orphan tree needs its own.
+          echo '{"git":{"deploymentEnabled":false}}' > vercel.json
+          git add -- *.svg vercel.json
           git commit --quiet -m "Update README stats"
           git push --force origin output
