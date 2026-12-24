@@ -214,8 +214,12 @@ function render(stats, themeName) {
   const barW = Math.max(2, step - 4);
   const bars = stats.weekly
     .map((n, i) => {
-      const h = Math.max(2, Math.round((Math.sqrt(n) / max) * chartH));
       const x = (chartX + i * step + (step - barW) / 2).toFixed(1);
+      // Empty weeks get a flat track line so they read differently from quiet weeks.
+      if (n === 0) {
+        return `<rect x="${x}" y="${chartTop + chartH - 1}" width="${barW.toFixed(1)}" height="1" fill="${t.track}"/>`;
+      }
+      const h = Math.max(4, Math.round((Math.sqrt(n) / max) * chartH));
       return `<rect class="bar" x="${x}" y="${chartTop + chartH - h}" width="${barW.toFixed(1)}" height="${h}" rx="1.5"/>`;
     })
     .join("");
