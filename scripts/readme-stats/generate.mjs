@@ -271,7 +271,12 @@ function render(stats, themeName) {
     ${stat(colW / 2, fmt(stats.total), "Contributions (incl. private)", `${fmtDate(stats.since)} - present`)}
     <circle class="pulse" cx="${colW * 1.5}" cy="86" r="${ringR + 9}" fill="none" stroke="#3B82F6" stroke-width="1.5"/>
     <circle cx="${colW * 1.5}" cy="86" r="${ringR}" fill="none" stroke="${t.track}" stroke-width="6"/>
-    <circle class="ring" cx="${colW * 1.5}" cy="86" r="${ringR}" fill="none" stroke="url(#brand)" stroke-width="6" stroke-linecap="round" transform="rotate(-90 ${colW * 1.5} 86)"/>
+    ${
+      // A zero-length arc with a round linecap still draws a dot, so skip it.
+      stats.current.length
+        ? `<circle class="ring" cx="${colW * 1.5}" cy="86" r="${ringR}" fill="none" stroke="url(#brand)" stroke-width="6" stroke-linecap="round" transform="rotate(-90 ${colW * 1.5} 86)"/>`
+        : ""
+    }
     <text x="${colW * 1.5}" y="93" class="num" text-anchor="middle">${stats.current.length}</text>
     <text x="${colW * 1.5}" y="112" class="sub" text-anchor="middle">${stats.current.length === 1 ? "day" : "days"}</text>
     <text x="${colW * 1.5}" y="160" class="label" text-anchor="middle">Current streak</text>
