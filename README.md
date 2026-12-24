@@ -1,93 +1,93 @@
-<h1 align="center">Syed Ibtihaj Ul Haque</h1>
-
 <p align="center">
-Product support engineer for self-hosted developer and infrastructure platforms, with a software engineering practice alongside it.
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset=".github/readme/banner-dark.svg" />
+  <img src=".github/readme/banner-light.svg" width="100%" alt="Syed Ibtihaj Ul Haque. I work on developer tooling, infrastructure and LLM systems, and I like knowing how things behave once they reach production." />
+</picture>
 </p>
 
 <p align="center">
-Melbourne, VIC, Australia - Nearly five years in cloud and platform support, since my first AWS role in January 2022
+  <a href="https://syedibtihaj.com"><img src=".github/readme/badge-portfolio.svg" height="32" alt="Portfolio: syedibtihaj.com" /></a>
+  <a href="https://www.linkedin.com/in/ib-02"><img src=".github/readme/badge-linkedin.svg" height="32" alt="LinkedIn: ib-02" /></a>
+  <a href="https://syedibtihaj.com/resume"><img src=".github/readme/badge-resume.svg" height="32" alt="Resume: online" /></a>
 </p>
-
-<p align="center">
-  <a href="https://syedibtihaj.com"><img src="https://img.shields.io/badge/Portfolio-syedibtihaj.com-1E40AF?style=flat-square" alt="Portfolio" /></a>
-  <a href="https://www.linkedin.com/in/ib-02"><img src="https://img.shields.io/badge/LinkedIn-ib--02-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="https://syedibtihaj.com/resume"><img src="https://img.shields.io/badge/Resume-online-2563EB?style=flat-square" alt="Resume" /></a>
-</p>
-
----
 
 ## About
 
-I spend most of my day inside other people's production systems.
-At AWS that meant Amazon EKS escalations for business-critical container workloads, and at HashiCorp (IBM) it meant self-managed Terraform Enterprise, Consul and Nomad running in customers' own clouds, data centres and air-gapped networks.
-Today I support CodeRabbit's AI code review platform and help build support for its enterprise self-hosted deployments, which includes reproducing bugs, logging them with evidence, and submitting fixes as pull requests.
-Outside of support I build software: through Webifex Labs I have delivered 20+ production web applications, and I build tools like the ones below to make incident work and infrastructure testing less manual.
+Most of what I know comes from production systems that broke in ways nobody planned for.
+I've spent years debugging Kubernetes clusters, Terraform Enterprise installs in air-gapped networks and service meshes in other people's data centres, usually while something important was down.
+That taught me to care about what software does after it ships: how it fails, how you observe it, and how you get it back.
+I bring that to everything I build, from client applications at my studio, Webifex Labs, to an AI marking platform and the open-source tools below.
 
-## Experience
+## What I'm working on: AI code review at CodeRabbit
 
-**CodeRabbit** - Senior Product Support Engineer - Aug 2026 to present
+I'm a Senior Product Support Engineer at CodeRabbit, which reviews pull requests with AI on GitHub, GitLab, Bitbucket and Azure DevOps, and in the IDE and CLI.
 
-- Investigate customer-reported bugs, reproduce them with root-cause evidence, log them in Linear, and submit fixes as pull requests for engineering review.
-- Help build the support capability for enterprise self-hosted (on-premises) deployments, an early-stage offering: troubleshooting runbooks, diagnostic data collection, escalation paths and reproduction environments.
-- Act as a technical point of contact for early self-hosted customers on installation, configuration and Git platform integrations (GitHub, GitLab, Bitbucket, Azure DevOps).
+The way software gets built is changing quickly.
+AI coding agents can now write a feature in minutes, so the slow and risky step is no longer writing code but understanding it: is this change correct, safe and something the team actually wants to own?
+Review used to be a formality that one tired person did at the end of the day.
+It's becoming the main quality gate in the lifecycle.
+CodeRabbit sits at that point, reading every change in the context of the whole codebase and giving engineers a first pass so their own attention goes to the decisions that matter.
 
-**HashiCorp (IBM)** - Senior Product Support Engineer (Enterprise & On-Premises) - Nov 2024 to Jul 2026
+My part is the enterprise self-hosted side: running it inside customers' own infrastructure, reproducing bugs, writing them up for engineering and starting to ship fixes myself.
 
-- Supported self-managed Terraform Enterprise, Consul Enterprise and Nomad Enterprise in customers' own AWS, Azure and GCP accounts, private data centres and air-gapped networks.
-- Owned Sev1 incidents where a TFE outage halted infrastructure delivery across a whole organisation, keeping every change in live production evidence-based, reviewed and reversible.
-- Led an observability initiative on TFE telemetry and authored customer documentation and sample Datadog and Grafana dashboards for early detection of service degradation.
-- Led a Hack Week team that built NexSev, an AI incident response assistant with a Slack bot, Zendesk and knowledge base integrations, custom MCP tools and a Next.js interface that drafts CAN and RCA reports.
+## What I'm building
 
-**Webifex Labs** - Founder & Lead Engineer (Part-time / Freelance) - Aug 2022 to present
+### Open source
 
-- Led a development team delivering 20+ production web applications for pharmaceutical, education and non-profit clients with Next.js, TypeScript and React.
-- Built e-commerce platforms with Stripe and PayPal integrations, authentication and PostgreSQL or MongoDB backends.
-- Built the Python FastAPI RAG service for an EdTech AI marking platform: hybrid Pinecone retrieval with reranking, a LangGraph marking workflow, Mathpix OCR, and AWS Bedrock as the grading judge, plus an evaluation runner for grading models.
+| Project | What it is | Status |
+| --- | --- | --- |
+| [bolt](https://github.com/sibtihaj/bolt) | Provisions Terraform Enterprise test environments in one command, so reproducing a customer issue takes minutes instead of an afternoon. Go, installable from my [Homebrew tap](https://github.com/sibtihaj/homebrew-tap). | Preparing the first public release |
+| **DOM** | A lightweight development environment that aims to give you the features of a desktop IDE with the memory footprint of a terminal editor. | In active development, repository coming soon |
 
-**Amazon Web Services** - Cloud Support Engineer - Dec 2022 to Aug 2024
+### Studifex
 
-- Managed escalation tickets raised by Cloud Engineers for Amazon EKS and supported high-severity cases.
-- Handled business-critical cases within a 4-hour resolution SLA.
-- Completed the Subject Matter Expert technical pathway for EKS and served on the EKS on-call rotation.
+I'm Founder and CTO of Studifex, an AI marking platform for VCE students, built through Webifex Labs.
+Students photograph their handwritten maths working and get marked step by step against the official marking guide.
 
-**Amazon Web Services** - Associate Cloud Support Engineer - Jan 2022 to Dec 2022
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset=".github/readme/studifex-pipeline-dark.svg" />
+  <img src=".github/readme/studifex-pipeline-light.svg" width="100%" alt="Studifex marking pipeline: photo, OCR, retrieval, marking, judge, feedback" />
+</picture>
 
-- Handled Enterprise, Business and Developer support cases, mainly on Amazon EKS and ECS, in live contact with customers around the globe.
-- Moved from a cybersecurity background to meeting KPIs in the containers profile.
+The parts I designed and built:
 
-Before AWS I worked in support and administration roles at the Department of Justice & Community Safety, Officeworks, the Summer Foundation and RMIT University (Sep 2017 to Jan 2022).
+- **Reading the work:** Mathpix OCR turns handwriting into LaTeX that can be compared with model solutions.
+- **Finding the right solution:** dense and sparse Pinecone indexes searched in parallel, merged with reciprocal rank fusion and reranked with BGE, with Cohere Rerank as a fallback.
+- **Marking:** a LangGraph workflow marks each step against the rubric.
+  Claude on AWS Bedrock judges every grounded mark, with Haiku as a fallback and a stronger escalation pass for hard or inconsistent cases.
+- **Knowing whether it's right:** an evaluation runner measures agreement with human markers.
+  Those results are why I moved the judge from open-source models to Bedrock.
+- **Running it:** a Python FastAPI service on AWS EC2, deployed by GitHub Actions with OIDC, traced with Langfuse and OpenTelemetry, with errors in Sentry and logs in Axiom.
 
-## Featured projects
+### Other things I've built
 
 | Project | What it is | Stack |
 | --- | --- | --- |
-| [bolt](https://github.com/sibtihaj/bolt) | Environment provisioning tool for Terraform Enterprise, installable from my [Homebrew tap](https://github.com/sibtihaj/homebrew-tap). | Go |
-| [ai-incident-assistant](https://github.com/sibtihaj/ai-incident-assistant) | Incident response playground with authenticated chat, MCP incident tools, template-driven CAN and RCA generation, and gateway-routed models. [Live](https://ai-incident-assistant.vercel.app/) - [case study](https://syedibtihaj.com/projects/ai-incident-assistant) | Next.js, TypeScript, Supabase, LangChain, MCP, Vercel AI Gateway, LangSmith |
-| [go-booking-system](https://github.com/sibtihaj/go-booking-system) | IB Scheduling, a booking platform built to stay correct under pressure, with race-safe reservations and full telemetry. [Live](https://go-booking-system.vercel.app/) - [case study](https://syedibtihaj.com/projects/ib-scheduling) | Go (chi, pgx, OIDC JWT), Next.js, Supabase Postgres, Railway, Vercel, Prometheus, Grafana |
+| [ai-incident-assistant](https://github.com/sibtihaj/ai-incident-assistant) | Incident response assistant with MCP incident tools and template-driven CAN and RCA reports. [Live](https://ai-incident-assistant.vercel.app/) · [case study](https://syedibtihaj.com/projects/ai-incident-assistant) | Next.js, Supabase, LangChain, MCP, Vercel AI Gateway, LangSmith |
+| [go-booking-system](https://github.com/sibtihaj/go-booking-system) | A booking platform built to stay correct under load, with race-safe reservations and full telemetry. [Live](https://go-booking-system.vercel.app/) · [case study](https://syedibtihaj.com/projects/ib-scheduling) | Go, pgx, Next.js, Supabase Postgres, Prometheus, Grafana |
 | [notetaker-mcp](https://github.com/sibtihaj/notetaker-mcp) | MCP server for taking notes and fetching transcripts. | Python, MCP |
-| [sibtihaj](https://github.com/sibtihaj/sibtihaj) | This repository, the source of my portfolio, with case studies, an on-site resume and my published support articles. [Live](https://syedibtihaj.com) | Next.js, TypeScript, Tailwind CSS |
+| Client work | 20+ production websites and web applications through Webifex Labs, including e-commerce with Stripe and PayPal and AI features for pharmaceutical and legal clients. | Next.js, TypeScript, React, PostgreSQL, MongoDB |
 
-## Tech stack
+## What I work with
 
 | Area | Tools |
-| --- | --- |
-| Languages | Go, TypeScript, Python, HCL |
-| Infrastructure and HashiCorp | Terraform Enterprise, Consul, Nomad, Vault, Kubernetes, Docker, Podman, PostgreSQL, Redis |
-| Cloud | AWS (EKS, ECS, RDS, VPC, S3, IAM, Bedrock), GCP, Azure |
-| Observability and tooling | Prometheus, Grafana, Datadog, GitHub Actions, Argo CD, Vercel, Langfuse |
-| Web | Next.js, React, Node.js, FastAPI, Supabase |
-| AI and MCP | Model Context Protocol, Vercel AI SDK, OpenAI API, Anthropic Claude, LangGraph, Pinecone, RAG with hybrid retrieval and reranking, LLM evaluation |
+| :--- | :--- |
+| Languages | <picture><source media="(prefers-color-scheme: dark)" srcset=".github/readme/stack-languages-dark.svg" /><img src=".github/readme/stack-languages-light.svg" height="42" alt="" /></picture><br />Python, TypeScript, Go, HCL |
+| AI and LLM systems | <picture><source media="(prefers-color-scheme: dark)" srcset=".github/readme/stack-ai-dark.svg" /><img src=".github/readme/stack-ai-light.svg" height="42" alt="" /></picture><br />Anthropic Claude, AWS Bedrock, OpenAI API, LangGraph, LangChain, Model Context Protocol, Vercel AI SDK, Pinecone, hybrid retrieval and reranking, LLM evaluation, Langfuse, LangSmith |
+| Infrastructure | <picture><source media="(prefers-color-scheme: dark)" srcset=".github/readme/stack-infrastructure-dark.svg" /><img src=".github/readme/stack-infrastructure-light.svg" height="42" alt="" /></picture><br />Kubernetes, Docker, Podman, Terraform Enterprise, Consul, Nomad, Vault, PostgreSQL, Redis |
+| Cloud | <picture><source media="(prefers-color-scheme: dark)" srcset=".github/readme/stack-cloud-dark.svg" /><img src=".github/readme/stack-cloud-light.svg" height="42" alt="" /></picture><br />AWS (EKS, ECS, EC2, Bedrock, RDS, S3, IAM), GCP, Azure |
+| Observability and delivery | <picture><source media="(prefers-color-scheme: dark)" srcset=".github/readme/stack-delivery-dark.svg" /><img src=".github/readme/stack-delivery-light.svg" height="42" alt="" /></picture><br />OpenTelemetry, Prometheus, Grafana, Datadog, Sentry, GitHub Actions, Argo CD, Vercel |
+| Web | <picture><source media="(prefers-color-scheme: dark)" srcset=".github/readme/stack-web-dark.svg" /><img src=".github/readme/stack-web-light.svg" height="42" alt="" /></picture><br />Next.js, React, Node.js, FastAPI, Supabase |
 
-## Certifications
+## What I'm interested in
 
-| Certification | Issuer |
-| --- | --- |
-| AWS Certified Solutions Architect - Associate | Amazon Web Services |
-| Certified Kubernetes Administrator (CKA) | The Linux Foundation / CNCF |
-| HashiCorp Certified: Terraform Associate | HashiCorp |
-| HashiCorp Certified: Consul Associate | HashiCorp |
+- How AI changes code review, testing and ownership when most code is no longer typed by hand.
+- Evaluating LLM systems properly, measuring whether they're right rather than guessing from a few examples.
+- Self-hosted and air-gapped software, and what it takes to make it boring to run.
+- Fast, light developer tools.
 
-I hold a Bachelor of Information Technology (Cybersecurity) from Monash University and am completing the Machine Learning Specialization from DeepLearning.AI on Coursera.
+Certified in AWS Solutions Architect - Associate, Kubernetes (CKA), Terraform and Consul.
+Currently completing the Machine Learning Specialization from DeepLearning.AI.
 
 ## Writing
 
@@ -102,11 +102,10 @@ More context on each one is on [syedibtihaj.com/blog](https://syedibtihaj.com/bl
 
 ## GitHub stats
 
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=sibtihaj&show_icons=true&hide_border=true&title_color=1E40AF&icon_color=2563EB" alt="GitHub stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sibtihaj&layout=compact&hide_border=true&title_color=1E40AF" alt="Top languages" />
-  <img height="165" src="https://streak-stats.demolab.com/?user=sibtihaj&hide_border=true&ring=2563EB&fire=1E40AF&currStreakLabel=1E40AF" alt="GitHub streak" />
-</p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sibtihaj/sibtihaj/output/stats-dark.svg" />
+  <img src="https://raw.githubusercontent.com/sibtihaj/sibtihaj/output/stats-light.svg" width="100%" alt="GitHub activity: contributions including private work, current and longest streak, and contributions over the last 12 months" />
+</picture>
 
 ## Get in touch
 
